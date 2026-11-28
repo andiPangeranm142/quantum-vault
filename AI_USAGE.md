@@ -162,7 +162,7 @@ Hardhat; `forge test`: 8/8 Foundry) and by the verified on-chain run
 | `npm run build` (frontend) | Passes |
 | No secrets in repo / git history | Checked (see below) |
 | Testnet deploy | **Done 15 Nov 2026** — contract `0x0abdb86b…715a`, deploy tx `0x5821fcc…a1ddf` |
-| On-chain usage | **Done** — 6 locks: 2.0 QOR deposited, 1.5 QOR withdrawn, 0.5 QOR still locked (drill lock only, unlocks 18 Dec 2026). Three withdrawals with ML-DSA-87 proof: lock 3 `0xbb908fc5…`, lock 4 `0xfb7f4f1c…`, lock 2 `0x60fb99e6…` (23 Nov 2026) |
+| On-chain usage | **Done** — 7 locks: 2.5 QOR deposited, 1.5 QOR withdrawn, 1.0 QOR still locked (drill lock, unlocks 18 Dec 2026, + lock 5, unlocks 28 Dec 2026). Three withdrawals with ML-DSA-87 proof: lock 3 `0xbb908fc5…`, lock 4 `0xfb7f4f1c…`, lock 2 `0x60fb99e6…` (23 Nov 2026) |
 | QCAI two-stage audit | Stage 1 + stage 2: **85/100, MEDIUM, QUANTUM-SAFE** (19–20 Nov 2026; triage in `docs/QCAI-stage1-triage.md`, `docs/QCAI-stage2-triage.md`) |
 | Demo video (real recording) | Done + verified on-chain |
 | Live demo (GitHub Pages) | Done — https://andipangeranm142.github.io/quantum-vault/ |

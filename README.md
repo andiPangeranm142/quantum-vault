@@ -54,9 +54,10 @@ All of it is real on-chain usage by the deployer account, recorded in
 | Withdraw lock 4 (with ML-DSA-87 proof) | 0.1 QOR | `0xfb7f4f1c…f183ec` |
 | Withdraw lock 2 (with ML-DSA-87 proof) | 0.25 QOR | `0x60fb99e6…571dd` |
 
-Totals after the lock-2 withdrawal (23 Nov 2026): 2.0 QOR deposited, 1.5 QOR
-withdrawn, 0.5 QOR locked across 6 locks — the only remaining lock is the
-drill lock (0.5 QOR, 30-day, unlocks 2026-12-18). Lock 2 (0.25 QOR, 7-day lock)
+Totals after the lock-5 deposit (28 Nov 2026): 2.5 QOR deposited, 1.5 QOR
+withdrawn, 1.0 QOR locked across 7 locks — the remaining locks are the
+drill lock (0.5 QOR, 30-day, unlocks 2026-12-18) and lock 5 (0.5 QOR,
+30-day, unlocks 2026-12-28). Lock 2 (0.25 QOR, 7-day lock)
 was withdrawn 23 Nov 2026 via `withdrawWithProof` (4,627-byte ML-DSA-87 proof,
 tx `0x60fb99e6…571dd`, block 10582783, recorded in
 [`deployments/withdraw-lock2.json`](deployments/withdraw-lock2.json)); lock 4
