@@ -95,13 +95,22 @@
       "cosmosTx": "B9C87F93587A0EF7646E1BAF6A86A257DF639570F2FCBBB16A197C067C864EA1",
       "block": 10582783,
       "proof": "4627-byte ML-DSA-87 signature, recorded in deployments/withdraw-lock2.json"
+    },
+    {
+      "label": "Deposit 5 — 0.5 QOR, 30d lock",
+      "functionName": "deposit",
+      "args": "[\"1798480351\"]",
+      "value": "500000000000000000",
+      "tx": "0xceb5af3c3ed6b2cba4ec04b1cbdaf247821925f80c2d943c0e251d55bd39c23a",
+      "cosmosTx": "1A196C7674884EBE8565F52692918C441E27259C034CAA40F814F18537C89DAA",
+      "block": 10923110
     }
   ],
   "totals": {
-    "totalLockedQor": "0",
-    "totalDepositedQor": "1.5",
+    "totalLockedQor": "0.5",
+    "totalDepositedQor": "2.0",
     "totalWithdrawnQor": "1.5",
-    "lockCount": 5
+    "lockCount": 6
   },
   "locks": [
     {
@@ -138,7 +147,14 @@
       "unlockTime": 1794771698,
       "unlockTimeIso": "2026-11-15T19:41:38.000Z",
       "withdrawn": true
+    },
+    {
+      "lockId": 5,
+      "amountQor": "0.5",
+      "unlockTime": 1798480351,
+      "unlockTimeIso": "2026-12-28T17:52:31.000Z",
+      "withdrawn": false
     }
   ],
-  "recordedAt": "2026-11-23T00:01:22.091Z"
+  "recordedAt": "2026-11-28T17:53:03.936746Z"
 }

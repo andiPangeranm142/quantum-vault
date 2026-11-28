@@ -1,0 +1,16 @@
+{
+  "network": "qorechain-diana",
+  "chainId": 9800,
+  "contract": "0x0abdb86be55eb51cb090fd736651dff56d57715a",
+  "account": "0x766021EF474Bac02a206A53841099031a9B8E290",
+  "action": "deposit-lock",
+  "amount": "500000000000000000",
+  "amountQor": "0.5",
+  "lockId": 5,
+  "unlockTime": 1798480351,
+  "lockDays": 30,
+  "evmTx": "0xceb5af3c3ed6b2cba4ec04b1cbdaf247821925f80c2d943c0e251d55bd39c23a",
+  "cosmosTx": "1A196C7674884EBE8565F52692918C441E27259C034CAA40F814F18537C89DAA",
+  "block": 10923110,
+  "ranAt": "2026-11-28T17:52:34.781Z"
+}
